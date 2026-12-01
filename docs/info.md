@@ -9,12 +9,14 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-Explain how your project works
+When the clock pulses are initiated, the sequences for two traffic lights are automatically activated.
 
 ## How to test
 
-Explain how to use your project
+It should start automatically if the 1Hz clock pulse has already begun.
 
 ## External hardware
 
-List external hardware used in your project (e.g. PMOD, LED display, etc), if any
+Connect 3 LEDs (Output_0: Green 1, Output_1: Yellow 1, Output_2: Red 1) — this represents one side of the traffic light.
+
+Connect another 3 LEDs (Output_3: Green 2, Output_4: Yellow 2, Output_5: Red 2) — this represents the other side of the traffic light.
